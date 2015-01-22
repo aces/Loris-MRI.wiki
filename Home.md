@@ -5,3 +5,5 @@ This repository contains MRI and Imaging-related tools and utilities for the [LO
 Note this repository depends on the [dicom-archive-tools repository](https://github.com/aces/dicom-archive-tools), which is installed during the Imaging installation process. 
 
 Please consult the [README](https://github.com/aces/Loris-MRI) to get started.  
+
+Setup and Configuration documentation is presently housed in the [LORIS Imaging Databse wiki page](https://github.com/aces/Loris/wiki/Imaging-Database).
