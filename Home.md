@@ -6,4 +6,4 @@ Note this repository depends on the [dicom-archive-tools repository](https://git
 
 Please consult the [README](https://github.com/aces/Loris-MRI) to get started.  
 
-Setup and Configuration documentation is presently housed in the [LORIS Imaging Databse wiki page](https://github.com/aces/Loris/wiki/Imaging-Database).
+Setup and Configuration documentation is presently housed in the [LORIS Imaging Database wiki page](https://github.com/aces/Loris/wiki/Imaging-Database).
